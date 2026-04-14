@@ -2,7 +2,7 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <div className="navbar sticky top-0 z-50 bg-base-100/80 backdrop-blur-md shadow-md px-4 lg:px-10">
+    <div className="navbar sticky top-0 z-50 bg-base-100/80 backdrop-blur-md shadow-md px-4 lg:px-10 max-w-7xl mx-auto">
       
       {/* LEFT */}
       <div className="navbar-start">

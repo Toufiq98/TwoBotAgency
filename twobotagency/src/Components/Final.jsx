@@ -4,7 +4,7 @@ import Home from './Home';
 
 const Final = () => {
     return (
-        <div>
+        <div className=''>
             <Navbar></Navbar>
             <Home></Home>
             <h3>hi</h3>
